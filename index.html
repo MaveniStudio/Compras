@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" href="style.css">
+
+  <title>Document</title>
+</head>
+<body>
+  <main>
+    <h1>🛒Quicklist</h1>
+      <h2>Compras da semana</h1>
+  
+      <form>
+       <input type="text" name="compras" id="compras" placeholder="Adicione um novo item" required />
+        <label for="compras"></label>
+        <button>Adicionar Item</button>
+      </form>
+      <ul id="lista">
+        <li>
+          <label>
+            <input type="Checkbox" name="Checkbox" id="Checkbox" class="Checkbox">
+            <span>Pão de forma</span>
+          </label>
+          <button class="delete">🗑️</button>
+          </li>
+        <li>
+          <label>
+            <input type="Checkbox" name="Checkbox" class="Checkbox">
+            <span>Café preto</span>
+          </label>
+            <button class="delete">🗑️</button>
+          </li>
+      </ul>
+      <div id="alerta"></div>
+  </main>
+   <script src="scripts.js"></script>
+</body>
+</html>
